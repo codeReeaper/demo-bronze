@@ -1,0 +1,10 @@
+# Site estático, sem build: publica a raiz do repositório.
+[build]
+  publish = "."
+
+# Faz o navegador buscar a versão atual depois de cada deploy,
+# para ninguém ficar com página antiga em cache.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

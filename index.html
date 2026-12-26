@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- Demo B Fitness & Bronze — versão estática para GitHub + Netlify.
+     Mesma interface da demonstração aprovada; os agendamentos desta demo
+     ficam salvos no navegador (localStorage), sem servidor. -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B Fitness &amp; Bronze — Bronzeamento Expresso em Jardim Gramacho</title>
+  <meta name="description" content="Bronze expresso em 20 minutos na Rua Tocantins, 43, Jardim Gramacho. Terça a quinta R$ 90, plano mensal R$ 260. Agende online e escolha seu horário." />
+  <link rel="icon" href="assets/favicon.webp" type="image/webp" />
+  <!-- Fontes da identidade: serifada elegante + script da logo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Cabeçalho fixo com a marca e as três visões da demonstração -->
+  <header class="topo">
+    <div class="topo-inner">
+      <div class="marca">
+        <span class="marca-b">B</span>
+        <span class="marca-texto">
+          <span class="marca-nome">Fitness &amp; Bronze</span>
+          <span class="marca-sub">Moda fit &amp; bronze expresso</span>
+        </span>
+      </div>
+      <nav class="abas" aria-label="Visões da demonstração">
+        <button type="button" data-aba="cliente" class="aba ativa" aria-pressed="true">Cliente</button>
+        <button type="button" data-aba="dona" class="aba" aria-pressed="false">Dona</button>
+        <button type="button" data-aba="captacao" class="aba" aria-pressed="false">Google + Insta</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- O conteúdo de cada aba é montado pelo js/app.js -->
+  <main id="app"></main>
+
+  <footer class="rodape">
+    <p class="rodape-script">Seu bronze, do seu jeito!</p>
+    <p class="rodape-texto">Demonstração de site com agendamento criada pela Andrade Vixtor para a B Fitness &amp; Bronze · Jardim Gramacho</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
